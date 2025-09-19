@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Dasar CSS</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .judul {
+            color: red;
+        }
+
+        .section {
+            padding: 20px;
+            margin-bottom: 30px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+        }
+
+        .bg-color-example {
+            background-color: lightblue;
+        }
+        
+        .kontak {
+            background-color: lightgreen;
+            text-align: center;
+            padding: 50px;
+            border: 2px solid black;
+            margin: 20px;
+        }
+
+        .margin-example {
+            background-color: rgb(255, 255, 0); /* Kuning */
+        }
+        
+        .kotak-margin {
+            background-color: lightblue;
+            margin: 50px;
+        }
+
+        .padding-example {
+            background-color: lightyellow;
+        }
+        
+        .kotak-padding {
+            background-color: lightblue;
+            margin: 50px;
+            padding: 20px; 
+        }
+
+        .text-size-example {
+            background-color: #f0f0f0;
+        }
+        
+        .besar {
+            font-size: 24px;
+        }
+        
+        .kecil {
+            font-size: 12px;
+        }
+
+        h2 {
+            margin-top: 0;
+        }
+    </style>
+</head>
+<body>
+    <h1>Contoh-contoh Dasar CSS</h1>
+
+    <div class="section">
+        <h2>CSS Internal dan Inline</h2>
+        <h1 class="judul">
+            ini adalah CSS internal
+        </h1>
+        <h2 style="color: aqua;">
+            ini adalah CSS inline
+        </h2>
+    </div>
+
+    <div class="section bg-color-example">
+        <h2>Contoh Background dan Border</h2>
+        <div class="kontak">
+            <h1>perkenalkan</h1>
+            <p>Verdian Ari Subastian</p>
+        </div>
+    </div>
+
+    <div class="section margin-example">
+        <h2>Contoh Penggunaan Margin</h2>
+        <div class="kotak-margin">
+            <p>SMKN 8 Jember</p>
+            <p>Jurusan Rekayasa Perangkat Lunak</p>
+        </div>
+    </div>
+
+    <div class="section padding-example">
+        <h2>Contoh Penggunaan Padding</h2>
+        <div class="kotak-padding">
+            <p>SMKN 8 Jember</p>
+            <p>Jurusan Rekayasa Perangkat Lunak</p>
+        </div>
+    </div>
+
+    <div class="section text-size-example">
+        <h2>Contoh Ukuran Teks</h2>
+        <p class="besar">Teks ini berukuran besar.</p>
+        <p class="kecil">Teks ini berukuran kecil.</p>
+    </div>
+</body>
+</html>
